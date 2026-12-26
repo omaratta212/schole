@@ -1,0 +1,5 @@
+node_modules/
+.openai/hosting.json
+.DS_Store
+*.tar.gz
+__qa-*

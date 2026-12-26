@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://schole-focus.lacybluff128.chatgpt.site/sitemap.xml

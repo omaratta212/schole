@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1722">
+<meta name="robots" content="index,follow">
+<meta name="description" content="Scholē is an immersive, open-source focus timer for AI agent reviews, reading and rest. Create your rhythm with adjustable blocks, calming scenes, and a circular countdown.">
+<link rel="canonical" href="https://schole-focus.lacybluff128.chatgpt.site/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Scholē — A little room for attention">
+<meta property="og:description" content="A quiet, open-source focus timer for agent reviews, reading and rest.">
+<meta property="og:url" content="https://schole-focus.lacybluff128.chatgpt.site/">
+<meta property="og:image" content="https://schole-focus.lacybluff128.chatgpt.site/social.jpg">
+<meta property="og:image:width" content="1363">
+<meta property="og:image:height" content="936">
+<meta property="og:image:alt" content="Scholē’s warm amber reading mode, with a circular 50-minute timer.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Scholē — A little room for attention">
+<meta name="twitter:description" content="A quiet focus timer for agent reviews, reading and rest.">
+<meta name="twitter:image" content="https://schole-focus.lacybluff128.chatgpt.site/social.jpg">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Scholē — A little room for attention</title>
+<link rel="icon" type="image/svg+xml" href="/icon.svg">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<script>try{const t=localStorage.getItem('schole-theme'),s=JSON.parse(localStorage.getItem('schole-timer-v1')||'null');document.documentElement.dataset.theme=t==='dark'||t==='light'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.phase=[0,1,2].includes(s?.phase)?String(s.phase):'0'}catch{document.documentElement.dataset.theme='dark';document.documentElement.dataset.phase='0'}</script>
+<link rel="stylesheet" href="/style.css?v=4">
+</head>
+<body>
+<!-- Each stage is an original abstract environment, not a panel or decorative card grid. -->
+<div class="atmosphere" aria-hidden="true">
+ <div class="scene scene-agents">
+  <svg viewBox="0 0 1440 1000" preserveAspectRatio="xMidYMid slice" fill="none">
+   <defs><linearGradient id="gridfade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="currentColor" stop-opacity=".02"/><stop offset="1" stop-color="currentColor" stop-opacity=".52"/></linearGradient></defs>
+   <g stroke="url(#gridfade)" stroke-width="1.2"><path d="M-750 1000 680 410M-400 1000 695 410M-120 1000 710 410M160 1000 725 410M420 1000 740 410M650 1000 755 410M850 1000 770 410M1100 1000 785 410M1360 1000 800 410M1690 1000 815 410M2040 1000 830 410"/><path d="M0 520H1440M0 575H1440M0 650H1440M0 750H1440M0 890H1440M0 999H1440"/></g>
+   <g stroke="currentColor" opacity=".20"><path d="M0 208H350L430 128H690M1060 115h240l68 68h72M0 325h138l85-85h134M1087 310h147l104-103h102"/><circle cx="350" cy="208" r="3" fill="currentColor"/><circle cx="223" cy="240" r="3" fill="currentColor"/><circle cx="1234" cy="310" r="3" fill="currentColor"/></g>
+  </svg>
+   <svg class="motif agent-network" viewBox="0 0 320 280" aria-hidden="true" fill="none">
+    <g stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+     <path d="M150 145 82 76 45 76M150 145l74-71h43M150 145v78h90" opacity=".55"/>
+     <path class="signal-flow" d="M150 145 82 76 45 76M150 145l74-71h43M150 145v78h90" stroke-width="2.4"/>
+     <g class="agent-float"><rect x="96" y="99" width="108" height="91" rx="22" fill="currentColor" fill-opacity=".045"/><rect x="121" y="117" width="58" height="44" rx="13"/><path d="M150 117v-9m-14 35h1m25 0h1M137 152h26M115 135h6m58 0h6"/><circle cx="150" cy="105" r="3" fill="currentColor"/><path d="M128 175h44" opacity=".45"/></g>
+     <g class="agent-peer one"><rect x="9" y="48" width="72" height="55" rx="12" fill="currentColor" fill-opacity=".035"/><path d="m22 68 7 7-7 7m15 0h19M22 58h3m5 0h3"/></g>
+     <g class="agent-peer two"><rect x="231" y="48" width="72" height="55" rx="12" fill="currentColor" fill-opacity=".035"/><path d="m245 76 7 7 15-16m-19-7h22"/></g>
+     <g class="agent-peer three"><rect x="226" y="196" width="76" height="56" rx="12" fill="currentColor" fill-opacity=".035"/><path d="M242 213h44m-44 11h29m-29 11h35"/><path class="agent-cursor" d="M276 224h9" stroke-width="3"/></g>
+     <circle cx="82" cy="76" r="3" fill="currentColor"/><circle cx="224" cy="74" r="3" fill="currentColor"/><circle cx="150" cy="223" r="3" fill="currentColor"/>
+    </g>
+   </svg>
+   <svg class="motif agent-terminal" viewBox="0 0 300 180" aria-hidden="true" fill="none">
+    <g class="terminal-float" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="22" y="16" width="255" height="148" rx="17" fill="currentColor" fill-opacity=".035" stroke-width="1"/><path d="M22 45h255" opacity=".5"/><circle cx="39" cy="30" r="2.2" fill="currentColor"/><circle cx="49" cy="30" r="2.2" fill="currentColor"/><circle cx="59" cy="30" r="2.2" fill="currentColor"/><path d="m47 68 9 8-9 8m17 0h25m-40 21h109m-109 15h152m-152 15h66" stroke-width="2" opacity=".7"/><path class="agent-cursor" d="M121 135h12" stroke-width="3"/></g>
+   </svg>
+
+ </div>
+ <div class="scene scene-reading">
+  <svg viewBox="0 0 1440 1000" preserveAspectRatio="xMidYMid slice" fill="none">
+   <g class="page-paint"><path d="M-110 860C135 575 490 580 807 780c252 158 420 142 730-32V1120H-110Z" fill="currentColor" opacity=".10"/><path d="M-120 932C185 633 470 691 826 846c260 114 459 50 690-135v410H-120Z" fill="currentColor" opacity=".14"/><path d="M-100 1000C180 745 515 747 827 905c252 127 444 69 700-119v300H-100Z" fill="currentColor" opacity=".18"/></g>
+   <g stroke="currentColor" stroke-width="1.1" opacity=".23"><path d="M-115 745C154 496 384 539 662 680M-115 775C164 520 392 572 686 712M-115 805C165 546 396 594 711 744M-115 835C172 574 401 623 737 777M-115 865C178 602 413 652 767 810M-115 895C186 631 421 683 797 844M-115 925C190 663 430 715 827 879"/>
+   <path d="M1045 0c30 225 170 407 395 485M1090 0c30 196 157 359 350 425M1135 0c29 167 144 309 305 366M1180 0c25 139 113 247 260 307"/></g>
+  </svg>
+   <svg class="motif reading-book" viewBox="0 0 420 278" aria-hidden="true" fill="none">
+    <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4">
+     <path d="M210 224C159 190 96 185 28 209L39 74c62-27 123-21 171 19 48-40 109-46 171-19l11 135c-68-24-131-19-182 15Z" fill="currentColor" fill-opacity=".035"/>
+     <path d="M210 224C159 179 96 171 45 192L53 61c55-20 114-8 157 34C253 53 312 41 367 61l8 131c-51-21-114-13-165 32Z" fill="currentColor" fill-opacity=".045"/>
+     <path d="M210 96v128M56 84c47-15 93-6 133 20M57 102c45-15 90-7 132 20M59 120c45-14 90-6 130 20M60 138c45-12 89-5 129 20M62 156c43-12 88-4 127 18" opacity=".75"/>
+     <path d="M231 105c42-26 86-34 133-20m-133 38c42-26 88-35 132-20m-132 38c41-26 85-34 131-20m-131 38c40-25 86-32 130-20m-130 36c39-22 84-30 128-18" opacity=".65"/>
+     <path d="M30 217c70-25 126-18 180 14 54-32 110-39 180-14M29 224c71-24 129-17 181 15 52-32 110-39 181-15" opacity=".6"/>
+     <g class="turning-page"><path d="M210 224V96c48-43 102-54 157-35l8 131c-64-16-117-1-165 32Z" fill="currentColor" fill-opacity=".12" stroke-width="1.4"/><path d="M228 116c42-25 91-33 124-21M228 136c43-25 84-31 118-19m-118 39c40-23 80-29 113-18" opacity=".65"/></g>
+    </g>
+   </svg>
+   <svg class="motif book-stack" viewBox="0 0 240 210" aria-hidden="true" fill="none">
+    <g class="stack-float" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M25 149h178l15 24H36c-10 0-15-12-11-24ZM35 157h168m-164 9h174M40 113h159l-11 29H29l11-29Zm3 9h150m-159 12h155M25 79l160-13 18 28-160 13-18-28Zm16 6 145-11m-140 22 148-11M73 46l82-12 12 23-81 12-13-23Z" fill="currentColor" fill-opacity=".045"/></g>
+   </svg>
+
+ </div>
+ <div class="scene scene-break">
+  <svg viewBox="0 0 1440 1000" preserveAspectRatio="xMidYMid slice" fill="none">
+   <g><path d="M-80 718C225 540 460 621 727 720s521 95 790-90V1080H-80Z" fill="currentColor" opacity=".08"/><path d="M-80 800C205 631 535 666 789 785s469 88 730-60v355H-80Z" fill="currentColor" opacity=".13"/><path d="M-80 897C220 750 525 724 845 884c244 121 461 90 674-20v215H-80Z" fill="currentColor" opacity=".17"/></g>
+   <g stroke="currentColor" stroke-width="1.1" opacity=".25"><path d="M-55 677C214 524 472 585 737 673s491 116 786-83"/><path d="M-55 717C214 564 472 625 737 713s491 116 786-83"/><path d="M-55 757C214 604 472 665 737 753s491 116 786-83"/><path d="M-55 797C214 644 472 705 737 793s491 116 786-83"/><path d="M-55 837C214 684 472 745 737 833s491 116 786-83"/></g>
+   <circle cx="1133" cy="228" r="134" stroke="currentColor" opacity=".12"/><circle cx="1133" cy="228" r="176" stroke="currentColor" opacity=".08"/>
+  </svg>
+   <svg class="motif rest-leaf" viewBox="0 0 320 290" aria-hidden="true" fill="none">
+    <g class="breath-orbit" stroke="currentColor" stroke-width="1"><circle cx="160" cy="145" r="118" opacity=".30"/><circle cx="160" cy="145" r="92" opacity=".42"/></g>
+    <g class="leaf-drift" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M160 222c3-72 28-125 76-173-70 4-114 38-122 91-4 26 9 47 46 59" fill="currentColor" fill-opacity=".04"/><path d="M160 197c-7-38-18-59-49-79-17-11-39-14-64-9 18 55 58 76 113 88M160 197c14-36 46-52 89-58-18 42-47 61-89 58M164 168l48-76m-60 90-57-41m71 47 46-25"/></g>
+   </svg>
+   <svg class="motif rest-ripples" viewBox="0 0 300 160" aria-hidden="true" fill="none"><g class="ripple-drift" stroke="currentColor" stroke-width="1.2"><ellipse cx="150" cy="83" rx="123" ry="42" opacity=".24"/><ellipse cx="150" cy="83" rx="91" ry="30" opacity=".31"/><ellipse cx="150" cy="83" rx="61" ry="20" opacity=".48"/><ellipse cx="150" cy="83" rx="31" ry="10" opacity=".6"/></g></svg>
+
+ </div>
+ <div class="grain"></div>
+</div>
+<header class="mast">
+ <a class="brand" href="/" aria-label="Scholē home"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M8 10h7c3 0 5 2 5 5v15c0-3-2-5-5-5H8V10Zm24 0h-7c-3 0-5 2-5 5v15c0-3 2-5 5-5h7V10Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>scholē<span class="brand-dot">.</span></span></a>
+ <div class="mast-actions">
+  <button type="button" id="fullscreen" class="chrome-icon" hidden aria-label="Enter fullscreen" title="Fullscreen"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <button type="button" id="theme" class="chrome-icon" aria-label="Switch to light theme" title="Appearance"><svg data-light viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><svg data-dark viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 15a8.5 8.5 0 0 1-11-11A8.5 8.5 0 1 0 20 15Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <button type="button" id="settingsTop" class="rhythm-button"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 17h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="9" cy="7" r="3" fill="var(--surface)" stroke="currentColor" stroke-width="1.6"/><circle cx="15" cy="17" r="3" fill="var(--surface)" stroke="currentColor" stroke-width="1.6"/></svg><span>Rhythm</span></button>
+ </div>
+</header>
+<main class="focus-stage" aria-labelledby="phaseTitle">
+ <div class="focus-content">
+  <div class="dial-wrap">
+   <svg class="dial" viewBox="0 0 400 400" aria-hidden="true">
+    <circle class="dial-track" cx="200" cy="200" r="184" fill="none" stroke-width="2"/>
+    <circle class="dial-progress" id="progressCircle" cx="200" cy="200" r="184" fill="none" transform="rotate(-90 200 200)" stroke-width="5" stroke-linecap="round" stroke-dasharray="1156.106 1156.106" stroke-dashoffset="0"/>
+   </svg>
+   <div class="dial-face">
+    <h1 id="phaseTitle">Agent review</h1>
+    <div id="timer" class="timer" role="timer" aria-label="Time remaining">10:00</div>
+    <div id="stateChip" data-status="ready"><span id="stateText">Ready</span></div>
+   </div>
+  </div>
+  <div class="controls">
+   <button id="reset" type="button" class="control-ghost" aria-label="Reset current block" title="Reset"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4.5 10a8 8 0 1 1 1.6 7.2M4.5 10V4m0 6h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+   <button id="start" type="button" class="start"><svg id="playIcon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M8 5.5a1 1 0 0 1 1.5-.9l11 6.5a1 1 0 0 1 0 1.8l-11 6.5a1 1 0 0 1-1.5-.9V5.5Z"/></svg><svg id="pauseIcon" hidden viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><rect x="7" y="5" width="3.5" height="14" rx="1"/><rect x="14" y="5" width="3.5" height="14" rx="1"/></svg><span id="startLabel">Start</span></button>
+   <button id="skip" type="button" class="control-ghost" aria-label="Skip to next block" title="Skip"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 5 10 7-10 7V5Zm14 0v14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </div>
+  <p id="notice" class="notice" hidden></p>
+ </div>
+</main>
+<footer class="foot">
+ <div class="phase-path" id="phaseList" aria-label="Current rhythm">
+  <div class="phase-row" data-phase="0"><span class="phase-line"></span><span class="phase-item"><span class="phase-name">Agents</span><span class="phase-min"><b id="agentMinutes">10</b>m</span></span></div>
+  <div class="phase-row" data-phase="1"><span class="phase-line"></span><span class="phase-item"><span class="phase-name">Reading</span><span class="phase-min"><b id="readMinutes">25</b>m</span></span></div>
+  <div class="phase-row" data-phase="2"><span class="phase-line"></span><span class="phase-item"><span class="phase-name">Rest</span><span class="phase-min"><b id="breakMinutes">5</b>m</span></span></div>
+ </div>
+</footer>
+<dialog id="settingsDialog" aria-labelledby="settingsTitle"><form id="settingsForm">
+ <div class="dialog-head"><div><span class="eyebrow">YOUR PRACTICE</span><h2 id="settingsTitle">Find your rhythm.</h2></div><button type="button" id="closeSettings" class="chrome-icon" aria-label="Close settings"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button></div>
+ <p class="dialog-copy">Start small, or make room for a deeper reading block.</p>
+ <div class="presets" aria-label="Rhythm presets"><button id="gentlePreset" type="button" data-preset="gentle"><span>Gentle</span><small>10 / 25 / 5</small></button><button id="deepPreset" type="button" data-preset="deep"><span>Deep</span><small>10 / 50 / 5</small></button></div>
+ <div class="setting-fields"><label>Agent review <span class="input-wrap"><input id="setAgent" name="agent" required type="number" inputmode="numeric" min="1" max="120" step="1"><span>min</span></span></label><label>Reading <span class="input-wrap"><input id="setRead" name="read" required type="number" inputmode="numeric" min="1" max="120" step="1"><span>min</span></span></label><label>Break <span class="input-wrap"><input id="setBreak" name="break" required type="number" inputmode="numeric" min="1" max="120" step="1"><span>min</span></span></label></div>
+ <div class="rhythm-summary"><span id="cycleLength">40 minutes per round</span><span id="autoIndicator">Manual transitions</span></div>
+ <label class="switch-row"><span><strong>Auto-start next block</strong><small>When the timer is awake. Otherwise it waits.</small></span><input type="checkbox" id="setAuto" class="switch"></label>
+ <label class="switch-row"><span><strong>Completion tone</strong><small>A gentle sound, if the browser allows it.</small></span><input type="checkbox" id="setSound" class="switch"></label>
+ <label class="switch-row"><span><strong>Ambient animations</strong><small>Subtle movement only during active blocks.</small></span><input type="checkbox" id="setMotion" class="switch" checked></label>
+ <p class="setting-note">Active blocks keep their duration; edits apply to the next block or a reset.</p>
+ <button type="submit" class="start dialog-apply">Save rhythm</button>
+ <div class="today"><span id="todayDate" class="eyebrow">TODAY</span><div class="stats"><div><div class="stat-value" id="readingTotal">0<span>m</span></div><p>Reading completed</p></div><div><div class="stat-value" id="roundsTotal">0</div><p>Full rounds</p></div></div><p class="privacy-line"><span>Rhythm and history saved in this browser only.</span> <a class="source-link" href="https://github.com/omaratta212/schole" target="_blank" rel="noopener noreferrer">Open source on GitHub.</a></p></div>
+</form></dialog>
+<div id="announcement" class="sr-only" role="status" aria-live="polite"></div>
+<script type="module" src="/app.mjs?v=4"></script>
+</body>
+</html>
